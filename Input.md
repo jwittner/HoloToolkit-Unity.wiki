@@ -1,0 +1,1 @@
+HoloLens understand user's input in the form of Gaze, Gesture, Voice and Clicker.
