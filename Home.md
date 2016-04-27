@@ -8,7 +8,7 @@ Let's use the wiki to make it easier for developers to:
 
 Following pages will contain information specific to HoloToolkit components:
 
-1. Input
+1. [Input](https://github.com/Microsoft/HoloToolkit-Unity/wiki/Input)
 2. Sharing
 3. Spatial Mapping
 4. Spatial Sound
