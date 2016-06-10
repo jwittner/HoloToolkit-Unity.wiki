@@ -1,1 +1,0 @@
-Information related to HoloToolkit Utilities will be documented here.
