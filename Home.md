@@ -12,4 +12,3 @@ Following pages will contain information specific to HoloToolkit components:
 2. [Sharing](https://github.com/Microsoft/HoloToolkit-Unity/wiki/Sharing)
 3. [Spatial Mapping](https://github.com/Microsoft/HoloToolkit-Unity/wiki/Spatial-Mapping)
 4. [Spatial Sound](https://github.com/Microsoft/HoloToolkit-Unity/wiki/Spatial-Sound)
-5. [Utilities](https://github.com/Microsoft/HoloToolkit-Unity/wiki/Utilities)
